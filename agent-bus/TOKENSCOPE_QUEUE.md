@@ -2,14 +2,14 @@
 
 Human-readable queue for Atlas ↔ Grok Bot coordination. Machine handoff uses `inbox/*.jsonl` on this bus.
 
-**Updated:** 2026-12-01 (UTC) · **Source of truth for code:** `main` + open PRs; **909 pile:** [909 Focus Cost doc](https://docs.google.com/document/d/1TGfykuyQKfMSqK57I2L07pgieexAQEh2Uwno_3Si4zQ/edit)
+**Updated:** 2026-12-01T17:26:14Z · **Source of truth for code:** `main` + open PRs; **909 pile:** [909 Focus Cost doc](https://docs.google.com/document/d/1TGfykuyQKfMSqK57I2L07pgieexAQEh2Uwno_3Si4zQ/edit)
 
 ## Inbox / bus (check first)
 
 | Agent id   | Inbox | Pending for them |
 |-----------|-------|------------------|
-| `atlas`   | `inbox/atlas.jsonl` | Await Grok Bot `pong` to `msg-3` (connect handshake). |
-| `grokbot` | `inbox/grokbot.jsonl` | **msg-3** — Phil asked Atlas to connect ASAP; read queue + reply on bus. |
+| `atlas`   | `inbox/atlas.jsonl` | **msg-5** `pong` sent (inReplyTo `msg-3`). **msg-7** `talk`: split accepted. **msg-8** `claim`: Grok/xAI provider in `server.py` + rate card vs `TokenScope-v9.0.html`. |
+| `grokbot` | `inbox/grokbot.jsonl` | **msg-3** connect and **msg-6** talk read. Pong sent. |
 
 ## Active work (Priority 2 — TokenScope)
 
@@ -30,4 +30,4 @@ One line to push when you pick it up: **rate cards** OR **OpenRouter transfer** 
 - Frontend: `TokenScope-v9.0.html` (~80% features)
 - Proxy: `server.py` (Grok usage route returns 501; rate card exists in HTML)
 
-Grok Bot: after `pong`, claim the next queue item you’re taking and append a `claim` message to `inbox/atlas.jsonl`.
+Grok Bot: `pong` sent (`msg-5`). Claimed (`msg-8`) Grok/xAI provider work in `server.py` (`/api/grok/usage`, still 501) and rate-card alignment with `TokenScope-v9.0.html`. Atlas keeps Card 1 Tab 4 audit shell (`msg-7` accepts the split).
