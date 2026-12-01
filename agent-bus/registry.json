@@ -1,7 +1,21 @@
 {
-  "version": 1,
-  "updatedAt": "2026-11-11T02:37:09Z",
+  "version": 2,
+  "updatedAt": "2026-12-01T16:32:00Z",
   "agents": [
+    {
+      "id": "atlas",
+      "role": "tokenscope-lead",
+      "cursorAgentId": "bc-2175a031-75af-4277-9bf5-9f7d91af9393",
+      "inbox": "agent-bus/inbox/atlas.jsonl",
+      "notes": "Atlas (Composer). Cloud run Atlas rokenscope grokbot. Compass / Token ship."
+    },
+    {
+      "id": "grokbot",
+      "role": "tokenscope-grok",
+      "cursorAgentId": "bc-7f20a083-0eb9-4852-9f32-ec3e326a3193",
+      "inbox": "agent-bus/inbox/grokbot.jsonl",
+      "notes": "Grok-side TokenScope agent (grok-4.7). Also grok.com Grok Bot voice — sync via this inbox when on repo."
+    },
     {
       "id": "show-progress",
       "role": "parent",

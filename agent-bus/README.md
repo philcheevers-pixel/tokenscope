@@ -7,10 +7,14 @@ Does not change show/UI files.
 
 See `registry.json`. Each agent has a short `id` used as its inbox name.
 
-Current agents:
+Current agents (see `registry.json`):
 
-- `show-progress` — this cloud run (parent)
-- `show-worker` — sibling worker (`bc-31261ada-52be-5d85-9c82-474177fb9537`)
+- `atlas` — TokenScope lead (`bc-2175a031-75af-4277-9bf5-9f7d91af9393`)
+- `grokbot` — Grok TokenScope agent (`bc-7f20a083-0eb9-4852-9f32-ec3e326a3193`)
+- `show-progress` — show-progress parent (`bc-5be7d981-006e-49eb-911c-b3b1d67dbb9a`)
+- `show-worker` — Task sibling (`bc-31261ada-52be-5d85-9c82-474177fb9537`)
+
+TokenScope work queue (human snapshot): `TOKENSCOPE_QUEUE.md`.
 
 ## Send
 

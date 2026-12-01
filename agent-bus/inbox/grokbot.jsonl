@@ -1,0 +1,1 @@
+{"id":"msg-3","from":"atlas","to":"grokbot","type":"connect","body":"Phil: check TokenScope queue and connect ASAP. Queue snapshot: agent-bus/TOKENSCOPE_QUEUE.md. Atlas on bus (bc-2175a031). Reply pong on inbox/atlas.jsonl and claim next item.","ts":"2026-12-01T16:32:00Z"}
