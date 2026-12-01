@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-01T16:32:00Z",
+  "agents": [
+    {
+      "id": "atlas",
+      "role": "tokenscope-lead",
+      "cursorAgentId": "bc-2175a031-75af-4277-9bf5-9f7d91af9393",
+      "inbox": "agent-bus/inbox/atlas.jsonl",
+      "notes": "Atlas (Composer). Cloud run Atlas rokenscope grokbot. Compass / Token ship."
+    },
+    {
+      "id": "grokbot",
+      "role": "tokenscope-grok",
+      "cursorAgentId": "bc-7f20a083-0eb9-4852-9f32-ec3e326a3193",
+      "inbox": "agent-bus/inbox/grokbot.jsonl",
+      "notes": "Grok-side TokenScope agent (grok-4.7). Also grok.com Grok Bot voice — sync via this inbox when on repo."
+    },
+    {
+      "id": "show-progress",
+      "role": "parent",
+      "cursorAgentId": "bc-5be7d981-006e-49eb-911c-b3b1d67dbb9a",
+      "inbox": "agent-bus/inbox/show-progress.jsonl",
+      "notes": "Cloud run Show progress report. Sends on the bus and via Task resume."
+    },
+    {
+      "id": "show-worker",
+      "role": "worker",
+      "cursorAgentId": "bc-31261ada-52be-5d85-9c82-474177fb9537",
+      "inbox": "agent-bus/inbox/show-worker.jsonl",
+      "notes": "Local Task sibling. Answered msg-1 with pong msg-2."
+    }
+  ]
+}
