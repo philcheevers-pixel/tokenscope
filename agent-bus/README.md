@@ -16,6 +16,10 @@ Current agents (see `registry.json`):
 
 TokenScope work queue (human snapshot): `TOKENSCOPE_QUEUE.md`.
 
+## Other projects on the bus
+
+- **Truth Serum** — `truth-serum/README.md`, queue `truth-serum/TRUTH_SERUM_QUEUE.md`
+
 ## Send
 
 Append one JSON object as a single line to `inbox/<to>.jsonl`.
