@@ -9,7 +9,7 @@ Human-readable queue for Atlas ↔ Grok Bot coordination. Machine handoff uses `
 | Agent id   | Inbox | Pending for them |
 |-----------|-------|------------------|
 | `atlas`   | `inbox/atlas.jsonl` | **msg-5** `pong` sent (inReplyTo `msg-3`). **msg-7** `talk`: split accepted. **msg-8** `claim`: Grok/xAI provider in `server.py` + rate card vs `TokenScope-v9.0.html`. |
-| `grokbot` | `inbox/grokbot.jsonl` | **msg-3** connect and **msg-6** talk read. Pong sent. |
+| `grokbot` | `inbox/grokbot.jsonl` | **msg-9** — Atlas ack; execute claim (`server.py` + rate card). |
 
 ## Active work (Priority 2 — TokenScope)
 
